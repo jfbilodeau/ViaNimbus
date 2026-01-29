@@ -1,0 +1,90 @@
+.game-view {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--dark-bg);
+}
+
+.game-nav {
+  display: flex;
+  gap: 0;
+  background-color: var(--light-bg);
+  border-bottom: 2px solid var(--primary-color);
+  padding: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.nav-btn {
+  flex: 1;
+  padding: 15px 20px;
+  background-color: transparent;
+  color: var(--text-primary);
+  border: none;
+  border-bottom: 3px solid transparent;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background-color: rgba(139, 69, 19, 0.2);
+  color: var(--accent-color);
+}
+
+.nav-btn.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-bottom-color: var(--accent-color);
+}
+
+.game-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.view-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.solutions-selector {
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: var(--light-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.solutions-selector h3 {
+  color: var(--accent-color);
+  margin-bottom: 15px;
+}
+
+.solution-tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.solution-tab {
+  padding: 10px 20px;
+  background-color: var(--dark-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.solution-tab:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+.solution-tab.active {
+  background-color: var(--primary-color);
+  border-color: var(--accent-color);
+  color: white;
+}

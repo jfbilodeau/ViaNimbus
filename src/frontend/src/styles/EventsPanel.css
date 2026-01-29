@@ -1,0 +1,78 @@
+.events-panel {
+  background-color: var(--light-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.events-panel h3 {
+  color: var(--accent-color);
+  margin-bottom: 20px;
+  font-size: 18px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+}
+
+.events-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.event-item {
+  background-color: var(--dark-bg);
+  border-left: 3px solid var(--warning);
+  border-radius: 4px;
+  padding: 15px;
+  transition: all 0.3s ease;
+}
+
+.event-item:hover {
+  border-left-color: var(--accent-color);
+  box-shadow: 0 2px 8px rgba(255, 215, 0, 0.1);
+}
+
+.event-item h4 {
+  margin-bottom: 8px;
+  color: var(--accent-color);
+  font-size: 14px;
+}
+
+.event-item p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.event-effects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.effect {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.effect.positive {
+  background-color: rgba(76, 175, 80, 0.3);
+  color: var(--success);
+}
+
+.effect.negative {
+  background-color: rgba(244, 67, 54, 0.3);
+  color: var(--danger);
+}
+
+.effect.warning {
+  background-color: rgba(255, 152, 0, 0.3);
+  color: var(--warning);
+}

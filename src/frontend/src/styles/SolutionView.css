@@ -1,0 +1,217 @@
+.solution-view {
+  background-color: var(--light-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.solution-view h2 {
+  color: var(--accent-color);
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+.solution-view .description {
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.solution-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.solution-section {
+  background-color: var(--dark-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.solution-section h3 {
+  color: var(--accent-color);
+  margin-bottom: 15px;
+  font-size: 16px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+}
+
+.metric-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.metric {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: var(--light-bg);
+  border-radius: 4px;
+}
+
+.metric .label {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.metric .value {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.metric .value.satisfaction-0 { color: var(--danger); }
+.metric .value.satisfaction-1 { color: var(--danger); }
+.metric .value.satisfaction-2 { color: var(--danger); }
+.metric .value.satisfaction-3 { color: var(--warning); }
+.metric .value.satisfaction-4 { color: var(--warning); }
+.metric .value.satisfaction-5 { color: var(--accent-color); }
+.metric .value.satisfaction-6 { color: var(--success); }
+.metric .value.satisfaction-7 { color: var(--success); }
+.metric .value.satisfaction-8 { color: var(--success); }
+.metric .value.satisfaction-9 { color: var(--success); }
+.metric .value.satisfaction-10 { color: var(--success); }
+
+.health-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.health-item {
+  display: grid;
+  grid-template-columns: 100px 1fr 40px;
+  gap: 10px;
+  align-items: center;
+}
+
+.health-item label {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.progress-bar {
+  height: 8px;
+  background-color: var(--light-bg);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar .progress {
+  height: 100%;
+  background: linear-gradient(to right, var(--danger), var(--warning), var(--success));
+  transition: width 0.3s ease;
+}
+
+.health-item span {
+  text-align: right;
+  font-weight: bold;
+  font-size: 12px;
+  color: var(--accent-color);
+}
+
+.issue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.issue {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: var(--light-bg);
+  border-radius: 4px;
+  border-left: 3px solid var(--danger);
+}
+
+.issue .label {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.issue .value {
+  font-weight: bold;
+  color: var(--danger);
+}
+
+.arch-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.arch-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: var(--light-bg);
+  border-radius: 4px;
+}
+
+.arch-item .label {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.arch-item .value {
+  font-weight: bold;
+  color: var(--accent-color);
+}
+
+.requirements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.requirement-item {
+  padding: 12px;
+  background-color: var(--light-bg);
+  border-radius: 4px;
+  border-left: 3px solid var(--primary-color);
+}
+
+.req-desc {
+  margin-bottom: 8px;
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.req-details {
+  display: flex;
+  gap: 15px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: var(--light-bg);
+  border-radius: 4px;
+}
+
+.user-group .region {
+  font-weight: bold;
+  color: var(--accent-color);
+  font-size: 13px;
+}
+
+.user-group .count {
+  color: var(--success);
+  font-weight: bold;
+}

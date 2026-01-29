@@ -1,0 +1,168 @@
+.team-mode {
+  background-color: var(--light-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.team-mode h2 {
+  color: var(--accent-color);
+  margin-bottom: 30px;
+  font-size: 28px;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 15px;
+}
+
+.team-section, .hiring-section {
+  margin-bottom: 40px;
+}
+
+.team-section h3, .hiring-section h3 {
+  color: var(--accent-color);
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.team-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.team-member-card {
+  background-color: var(--dark-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.team-member-card:hover {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+}
+
+.member-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+}
+
+.member-header h4 {
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.state-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.state-badge.available {
+  background-color: rgba(76, 175, 80, 0.3);
+  color: var(--success);
+}
+
+.state-badge.assigned {
+  background-color: rgba(255, 215, 0, 0.3);
+  color: var(--accent-color);
+}
+
+.state-badge.training {
+  background-color: rgba(33, 150, 243, 0.3);
+  color: #21f0f3;
+}
+
+.member-skills {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-bottom: 15px;
+  font-size: 13px;
+}
+
+.member-skills span {
+  background-color: rgba(139, 69, 19, 0.3);
+  padding: 6px;
+  border-radius: 3px;
+  color: var(--accent-color);
+}
+
+.member-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.member-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.task-select {
+  flex: 1;
+  min-width: 150px;
+}
+
+.hiring-section {
+  padding: 20px;
+  background-color: var(--dark-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+}
+
+.candidates-list {
+  margin-top: 20px;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.candidates-list h3 {
+  margin-top: 0;
+}
+
+.candidate-card {
+  background-color: var(--light-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 15px;
+}
+
+.candidate-info {
+  flex: 1;
+}
+
+.candidate-info h4 {
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.candidate-skills {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  margin-bottom: 8px;
+  color: var(--accent-color);
+}
+
+.candidate-cost {
+  display: flex;
+  gap: 15px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}

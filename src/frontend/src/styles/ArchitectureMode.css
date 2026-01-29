@@ -1,0 +1,214 @@
+.architecture-mode {
+  background-color: var(--light-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.architecture-mode h2 {
+  color: var(--accent-color);
+  margin-bottom: 30px;
+  font-size: 28px;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 15px;
+}
+
+.architecture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.architecture-section {
+  background-color: var(--dark-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.architecture-section h3 {
+  color: var(--accent-color);
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.region-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.region-option {
+  position: relative;
+}
+
+.region-option input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.region-option label {
+  display: block;
+  padding: 15px;
+  background-color: var(--light-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.region-option input[type="radio"]:checked + label {
+  border-color: var(--accent-color);
+  background-color: rgba(255, 215, 0, 0.1);
+}
+
+.region-option label strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--accent-color);
+}
+
+.region-option label p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.region-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  font-size: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-color);
+}
+
+.region-stats span {
+  color: var(--text-secondary);
+}
+
+.scale-selector {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.scale-btn {
+  padding: 12px;
+  background-color: var(--light-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.scale-btn:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+.scale-btn.active {
+  background-color: var(--primary-color);
+  border-color: var(--accent-color);
+  color: white;
+}
+
+.feature-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.feature-control {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.feature-control label {
+  min-width: 100px;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.feature-control input[type="range"] {
+  flex: 1;
+  padding: 0;
+  height: 6px;
+  border: none;
+  border-radius: 3px;
+  background: linear-gradient(to right, var(--danger), var(--warning), var(--success));
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.feature-control input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  cursor: pointer;
+}
+
+.feature-control input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  cursor: pointer;
+  border: none;
+}
+
+.feature-control span {
+  min-width: 30px;
+  text-align: right;
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+.region-summary {
+  grid-column: 1 / -1;
+  background-color: rgba(139, 69, 19, 0.2);
+  border-color: var(--primary-color);
+}
+
+.summary-content p {
+  margin-bottom: 10px;
+  color: var(--text-primary);
+}
+
+.summary-content p:first-child {
+  font-size: 18px;
+  color: var(--accent-color);
+  margin-bottom: 15px;
+}
+
+.summary-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border-color);
+}
+
+.summary-stats .stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summary-stats .label {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.summary-stats .value {
+  font-weight: bold;
+  color: var(--accent-color);
+}
