@@ -65,8 +65,8 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
     const newState: GameState = {
       gameId: `game-${Date.now()}`,
       month: 1,
-      year: 2026,
-      budget: 50000,
+      year: -200,
+      budget: 10000,
       monthlyRevenue: 0,
       solutions: [createInitialSolution()],
       teamMembers: [],

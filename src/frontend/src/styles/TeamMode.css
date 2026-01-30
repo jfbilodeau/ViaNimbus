@@ -35,6 +35,9 @@
   border-radius: 6px;
   padding: 20px;
   transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .team-member-card:hover {
@@ -42,18 +45,31 @@
   box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
 }
 
+.member-face {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid var(--accent-color);
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
 .member-header {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
+  flex-direction: column;
   margin-bottom: 15px;
   border-bottom: 1px solid var(--border-color);
   padding-bottom: 10px;
+  width: 100%;
+  gap: 8px;
 }
 
 .member-header h4 {
   font-size: 16px;
   color: var(--text-primary);
+  text-align: center;
 }
 
 .state-badge {
@@ -86,6 +102,7 @@
   gap: 8px;
   margin-bottom: 15px;
   font-size: 13px;
+  width: 100%;
 }
 
 .member-skills span {
@@ -93,20 +110,25 @@
   padding: 6px;
   border-radius: 3px;
   color: var(--accent-color);
+  text-align: center;
 }
 
 .member-info {
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
+  gap: 5px;
   margin-bottom: 15px;
   font-size: 13px;
   color: var(--text-secondary);
+  width: 100%;
+  text-align: center;
 }
 
 .member-actions {
   display: flex;
+  flex-direction: column;
   gap: 8px;
-  flex-wrap: wrap;
+  width: 100%;
 }
 
 .task-select {
@@ -139,8 +161,17 @@
   margin-bottom: 15px;
   display: flex;
   justify-content: space-between;
-  align-items: start;
+  align-items: flex-start;
   gap: 15px;
+}
+
+.candidate-face {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid var(--accent-color);
+  object-fit: cover;
+  flex-shrink: 0;
 }
 
 .candidate-info {

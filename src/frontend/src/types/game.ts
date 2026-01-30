@@ -64,6 +64,7 @@ export interface TeamMember {
   skills: TeamMemberSkills;
   state: "available" | "assigned" | "training" | "vacation";
   assignedTask?: string;
+  face: number; // 1-5, representing face1.png to face5.png
 }
 
 export interface Region {

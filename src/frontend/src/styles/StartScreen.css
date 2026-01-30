@@ -24,6 +24,15 @@
   padding-bottom: 20px;
 }
 
+.start-header .logo {
+  max-width: 540px;
+  height: auto;
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .start-header h1 {
   font-size: 48px;
   color: var(--accent-color);

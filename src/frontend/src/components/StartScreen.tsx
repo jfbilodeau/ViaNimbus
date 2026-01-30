@@ -6,13 +6,13 @@ interface StartScreenProps {
 }
 
 export const StartScreen: React.FC<StartScreenProps> = ({ onStartGame }) => {
-  const [playerName, setPlayerName] = useState('');
+  const [playerName, setPlayerName] = useState('Caius');
 
   return (
     <div className="start-screen">
       <div className="start-container">
         <div className="start-header">
-          <h1>ViaNimbus</h1>
+          <img src="/images/logo.png" alt="ViaNimbus Logo" className="logo" />
           <p className="subtitle">Praefectus Nubium — The Prefect of the Clouds</p>
           <p className="tagline">Cloud infrastructure management meets Roman statecraft</p>
         </div>

@@ -1,0 +1,31 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"type": "chrome",
+			"request": "launch",
+			"name": "Launch React App",
+			"url": "http://localhost:3000",
+			"webRoot": "${workspaceFolder}/src/frontend/src",
+			"preLaunchTask": "Start React Dev Server",
+			"serverReadyAction": {
+				"pattern": "webpack compiled|Compiled successfully",
+				"uriFormat": "http://localhost:3000",
+				"action": "openExternally"
+			}
+		},
+		{
+			"type": "msedge",
+			"request": "launch",
+			"name": "Launch React App (Edge)",
+			"url": "http://localhost:3000",
+			"webRoot": "${workspaceFolder}/src/frontend/src",
+			"preLaunchTask": "Start React Dev Server",
+			"serverReadyAction": {
+				"pattern": "webpack compiled|Compiled successfully",
+				"uriFormat": "http://localhost:3000",
+				"action": "openExternally"
+			}
+		}
+	]
+}
