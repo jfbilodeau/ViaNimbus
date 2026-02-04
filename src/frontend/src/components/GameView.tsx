@@ -3,7 +3,7 @@ import { GameState } from '../types/game';
 import { GameDashboard } from './GameDashboard';
 import { TeamMode } from './TeamMode';
 import { ArchitectureMode } from './ArchitectureMode';
-import { SolutionView } from './SolutionView';
+import { SolutionTeamMode } from './SolutionTeamMode';
 import { EventsPanel } from './EventsPanel';
 import '../styles/GameView.css';
 
@@ -17,7 +17,7 @@ interface GameViewProps {
   onUpdateSolution: (solution: any) => void;
 }
 
-type ViewMode = 'dashboard' | 'team' | 'architecture' | 'solutions';
+type ViewMode = 'dashboard' | 'team' | 'solutions' | 'architecture' | 'solutions-team';
 
 export const GameView: React.FC<GameViewProps> = ({
   gameState,
@@ -43,16 +43,16 @@ export const GameView: React.FC<GameViewProps> = ({
           Dashboard
         </button>
         <button
-          className={`nav-btn ${currentView === 'solutions' ? 'active' : ''}`}
-          onClick={() => setCurrentView('solutions')}
+          className={`nav-btn ${currentView === 'solutions-team' ? 'active' : ''}`}
+          onClick={() => setCurrentView('solutions-team')}
         >
-          Solutions
+          Solutions & Team
         </button>
         <button
           className={`nav-btn ${currentView === 'team' ? 'active' : ''}`}
           onClick={() => setCurrentView('team')}
         >
-          Team
+          Hiring
         </button>
         <button
           className={`nav-btn ${currentView === 'architecture' ? 'active' : ''}`}
@@ -76,7 +76,7 @@ export const GameView: React.FC<GameViewProps> = ({
           </div>
         )}
 
-        {currentView === 'solutions' && (
+        {currentView === 'solutions-team' && (
           <div className="view-container">
             <div className="solutions-selector">
               <h3>Select Solution</h3>
@@ -92,7 +92,15 @@ export const GameView: React.FC<GameViewProps> = ({
                 ))}
               </div>
             </div>
-            {selectedSolution && <SolutionView solution={selectedSolution} />}
+            {selectedSolution && (
+              <SolutionTeamMode
+                solution={selectedSolution}
+                teamMembers={gameState.teamMembers}
+                onAssignTeamMember={onAssignTeamMember}
+                onTrain={onTrainTeamMember}
+                onFire={onFireTeamMember}
+              />
+            )}
           </div>
         )}
 
